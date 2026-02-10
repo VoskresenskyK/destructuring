@@ -1,0 +1,11 @@
+{
+  "extends": "airbnb-base",
+  "env": {
+    "jest": true,
+    "browser": true
+  },
+  "rules": {
+    "linebreak-style": 0,
+    "eol-last": ["error", "always"]
+  }
+}
